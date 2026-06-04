@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Anniversaire Zanzè Angeline</title>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    overflow-x:hidden;
+    background:linear-gradient(135deg,#f8c1cc,#c8b0ff);
+}
+
+.page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    box-sizing:border-box;
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    padding:35px;
+    text-align:center;
+    border-radius:30px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    color:white;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+h2{
+    font-size:2rem;
+}
+
+p{
+    font-size:1.3rem;
+    line-height:1.6;
+}
+
+#btn{
+    position:fixed;
+    left:50%;
+    top:80%;
+    transform:translateX(-50%);
+    padding:15px 30px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4f8b;
+    font-size:1.2rem;
+    font-weight:bold;
+    cursor:pointer;
+    z-index:9999;
+}
+
+.page2{
+    background:linear-gradient(135deg,#ffd8e8,#c9b7ff);
+}
+
+.cat-scene{
+    text-align:center;
+    color:white;
+}
+
+.cat{
+    position:relative;
+    width:180px;
+    height:180px;
+    margin:auto;
+    animation:float 3s ease-in-out infinite;
+}
+
+.face{
+    width:180px;
+    height:180px;
+    background:white;
+    border-radius:50%;
+    position:relative;
+}
+
+.ears{
+    position:absolute;
+    width:100%;
+    top:-25px;
+}
+
+.ear{
+    width:50px;
+    height:50px;
+    background:white;
+    position:absolute;
+    transform:rotate(45deg);
+}
+
+.ear:first-child{
+    left:20px;
+}
+
+.ear:last-child{
+    right:20px;
+}
+
+.eyes{
+    display:flex;
+    justify-content:space-around;
+    padding-top:70px;
+}
+
+.eye{
+    width:20px;
+    height:20px;
+    background:black;
+    border-radius:50%;
+    animation:blink 4s infinite;
+}
+
+.nose{
+    width:14px;
+    height:14px;
+    background:pink;
+    border-radius:50%;
+    margin:15px auto 0;
+}
+
+.mouth{
+    width:35px;
+    height:15px;
+    border-bottom:3px solid black;
+    margin:5px auto;
+}
+
+.tail{
+    position:absolute;
+    right:-35px;
+    top:90px;
+    width:60px;
+    height:12px;
+    background:white;
+    border-radius:20px;
+    transform-origin:left center;
+    animation:tail 1s infinite alternate;
+}
+
+.bubble{
+    margin-top:35px;
+    max-width:550px;
+    padding:25px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+    font-size:1.4rem;
+}
+
+.swipe{
+    margin-top:25px;
+    font-size:1rem;
+    opacity:0.8;
+    animation:float 2s infinite;
+}
+
+@keyframes blink{
+    0%,45%,100%{
+        transform:scaleY(1);
+    }
+    48%{
+        transform:scaleY(0.1);
+    }
+    52%{
+        transform:scaleY(1);
+    }
+}
+
+@keyframes tail{
+    from{
+        transform:rotate(-15deg);
+    }
+    to{
+        transform:rotate(15deg);
+    }
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="card">
+
+        <h1>🎉 Joyeux Anniversaire 🎂</h1>
+
+        <h2>Zanzè Angeline 🌹</h2>
+
+        <p>
+            Que cette journée soit remplie de bonheur,
+            de sourires, de réussite et de magnifiques souvenirs.
+        </p>
+
+        <p>
+            💖 Profite pleinement de cette journée spéciale. 💖
+        </p>
+
+        <div class="swipe">
+            ⬇️ Fais glisser vers le bas après la surprise ⬇️
+        </div>
+
+    </div>
+
+</div>
+
+<div class="page page2">
+
+    <div class="cat-scene">
+
+        <div class="cat">
+
+            <div class="ears">
+                <div class="ear"></div>
+                <div class="ear"></div>
+            </div>
+
+            <div class="face">
+
+                <div class="eyes">
+                    <div class="eye"></div>
+                    <div class="eye"></div>
+                </div>
+
+                <div class="nose"></div>
+
+                <div class="mouth"></div>
+
+            </div>
+
+            <div class="tail"></div>
+
+        </div>
+
+        <div class="bubble">
+            🎉 Joyeux anniversaire Zanzè Angeline ! 🎉
+            <br><br>
+            Aujourd'hui tu fêtes tes <b>17 ans</b> 🥳
+            <br><br>
+            Je te souhaite beaucoup de bonheur,
+            de réussite, de santé, de rires et de magnifiques souvenirs.
+            💖✨🌹
+            <br><br>
+            Passe une merveilleuse journée !
+        </div>
+
+    </div>
+
+</div>
+
+<button id="btn">💖 Touche-moi 💖</button>
+
+<script>
+
+const btn = document.getElementById("btn");
+
+let essais = 0;
+
+setInterval(() => {
+    confetti({
+        particleCount:8,
+        spread:90,
+        origin:{
+            x:Math.random(),
+            y:0
+        }
+    });
+},200);
+
+btn.addEventListener("click", () => {
+
+    if(essais < 3){
+
+        const x = Math.random() * (window.innerWidth - 180);
+        const y = Math.random() * (window.innerHeight - 100);
+
+        btn.style.left = x + "px";
+        btn.style.top = y + "px";
+        btn.style.transform = "none";
+
+        essais++;
+
+    }else{
+
+        btn.innerHTML = "🎵 Joyeux Anniversaire 🎵";
+        btn.disabled = true;
+
+        confetti({
+            particleCount:400,
+            spread:180,
+            origin:{y:0.6}
+        });
+
+        jouerMelodie();
+    }
+
+});
+
+function jouerNote(freq,duree,depart){
+
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+
+    setTimeout(() => {
+
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.frequency.value = freq;
+        osc.type = "sine";
+
+        osc.start();
+
+        gain.gain.setValueAtTime(0.2,ctx.currentTime);
+
+        gain.gain.exponentialRampToValueAtTime(
+            0.001,
+            ctx.currentTime + duree/1000
+        );
+
+        osc.stop(ctx.currentTime + duree/1000);
+
+    }, depart);
+}
+
+function jouerMelodie(){
+
+    const notes = [
+        264,264,297,264,352,330,
+        264,264,297,264,396,352,
+        264,264,528,440,352,330,297,
+        466,466,440,352,396,352
+    ];
+
+    let temps = 0;
+
+    notes.forEach(note => {
+
+        jouerNote(note,400,temps);
+
+        temps += 450;
+
+    });
+
+}
+
+</script>
+
+</body>
+  </html>
